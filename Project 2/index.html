@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites - Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 50px;
+      background: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+    nav {
+      background: #e67e22;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+    nav a:hover {
+      background: #d35400;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #d35400;
+    }
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .dish {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .dish img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #d35400;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍴 Delicious Bites</h1>
+    <p>Where Taste Meets Tradition</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Delicious Bites</h2>
+    <p style="text-align:center;">Enjoy freshly cooked meals with love and authentic flavors. Come hungry, leave happy!</p>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="dish">
+        <img src="pizza.jpg" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>Classic pizza topped with fresh tomatoes, mozzarella & basil.</p>
+        <strong>₹370</strong>
+      </div>
+      <div class="dish">
+        <img src="grilled-salmon-recipe-2.jpg" alt="Salmon">
+        <h3>Grilled Salmon</h3>
+        <p>Fresh salmon grilled to perfection with herbs & spices.</p>
+        <strong>₹350</strong>
+      </div>
+      <div class="dish">
+        <img src="360_F_202483549_3cDh8uaQ5OJG9GUDsp9YKSQNt69rjucc.jpg" alt="Salad">
+        <h3>Caesar Salad</h3>
+        <p>Crisp romaine, parmesan, and creamy Caesar dressing.</p>
+        <strong>₹230</strong>
+      </div>
+      <div class="dish">
+        <img src="istockphoto-541267186-612x612.jpg" alt="Chocolate Cake">
+        <h3>Chocolate Lava Cake</h3>
+        <p>Rich chocolate cake with molten center & vanilla ice cream.</p>
+        <strong>₹170</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center;">
+      At Delicious Bites, we bring you homemade flavors crafted from the freshest ingredients. 
+      Family-owned since 1999, we believe in serving not just food, but memories.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📍 21 Street Road,Frazor Town</p>
+    <p style="text-align:center;">📞 +91 7264829374</p>
+    <p style="text-align:center;">✉️ contact@deliciousbites.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Delicious Bites. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
